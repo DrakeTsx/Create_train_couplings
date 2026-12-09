@@ -1,0 +1,205 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "hook_steel": "train_couplings:block/hook_steel",
+    "hose": "train_couplings:block/hose",
+    "hose_head": "train_couplings:block/hose_head",
+    "particle": "train_couplings:block/hose_head"
+  },
+  "elements": [
+    {
+      "from": [
+        12,
+        11,
+        13
+      ],
+      "to": [
+        13,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        6.5,
+        12
+      ],
+      "to": [
+        13,
+        12,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hose"
+        },
+        "south": {
+          "texture": "#hose"
+        },
+        "east": {
+          "texture": "#hose"
+        },
+        "west": {
+          "texture": "#hose"
+        },
+        "up": {
+          "texture": "#hose"
+        },
+        "down": {
+          "texture": "#hose"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        4.5,
+        11
+      ],
+      "to": [
+        13.5,
+        6.5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hose_head"
+        },
+        "south": {
+          "texture": "#hose_head"
+        },
+        "east": {
+          "texture": "#hose_head"
+        },
+        "west": {
+          "texture": "#hose_head"
+        },
+        "up": {
+          "texture": "#hose_head"
+        },
+        "down": {
+          "texture": "#hose_head"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        11,
+        13
+      ],
+      "to": [
+        4,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        6.5,
+        12
+      ],
+      "to": [
+        4,
+        12,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hose"
+        },
+        "south": {
+          "texture": "#hose"
+        },
+        "east": {
+          "texture": "#hose"
+        },
+        "west": {
+          "texture": "#hose"
+        },
+        "up": {
+          "texture": "#hose"
+        },
+        "down": {
+          "texture": "#hose"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        4.5,
+        11
+      ],
+      "to": [
+        4.5,
+        6.5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hose_head"
+        },
+        "south": {
+          "texture": "#hose_head"
+        },
+        "east": {
+          "texture": "#hose_head"
+        },
+        "west": {
+          "texture": "#hose_head"
+        },
+        "up": {
+          "texture": "#hose_head"
+        },
+        "down": {
+          "texture": "#hose_head"
+        }
+      }
+    }
+  ]
+}

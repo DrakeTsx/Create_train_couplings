@@ -1,0 +1,156 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "buffer_sleeve": "train_couplings:block/buffer_sleeve",
+    "plunger": "train_couplings:block/plunger",
+    "buffer_edge": "train_couplings:block/buffer_edge",
+    "buffer_plate_round": "train_couplings:block/buffer_plate_round",
+    "particle": "train_couplings:block/plunger"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        8,
+        15
+      ],
+      "to": [
+        13,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        9,
+        9
+      ],
+      "to": [
+        11,
+        15,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#buffer_sleeve"
+        },
+        "south": {
+          "texture": "#buffer_sleeve"
+        },
+        "east": {
+          "texture": "#buffer_sleeve"
+        },
+        "west": {
+          "texture": "#buffer_sleeve"
+        },
+        "up": {
+          "texture": "#buffer_sleeve"
+        },
+        "down": {
+          "texture": "#buffer_sleeve"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        10,
+        4
+      ],
+      "to": [
+        10,
+        14,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#plunger"
+        },
+        "south": {
+          "texture": "#plunger"
+        },
+        "east": {
+          "texture": "#plunger"
+        },
+        "west": {
+          "texture": "#plunger"
+        },
+        "up": {
+          "texture": "#plunger"
+        },
+        "down": {
+          "texture": "#plunger"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        6.5,
+        3
+      ],
+      "to": [
+        13.5,
+        17.5,
+        4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#buffer_plate_round"
+        },
+        "south": {
+          "texture": "#buffer_plate_round"
+        }
+      }
+    },
+    {
+      "from": [
+        4.0,
+        8.0,
+        3
+      ],
+      "to": [
+        12.0,
+        16.0,
+        4
+      ],
+      "faces": {
+        "east": {
+          "texture": "#buffer_edge"
+        },
+        "west": {
+          "texture": "#buffer_edge"
+        },
+        "up": {
+          "texture": "#buffer_edge"
+        },
+        "down": {
+          "texture": "#buffer_edge"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "sa3_cast": "train_couplings:block/sa3_cast",
+    "hook_steel": "train_couplings:block/hook_steel",
+    "lever_grip": "train_couplings:block/lever_grip",
+    "particle": "train_couplings:block/lever_grip"
+  },
+  "elements": [
+    {
+      "from": [
+        0.5,
+        8,
+        11.75
+      ],
+      "to": [
+        1.5,
+        13.5,
+        13.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lever_grip"
+        },
+        "south": {
+          "texture": "#lever_grip"
+        },
+        "east": {
+          "texture": "#lever_grip"
+        },
+        "west": {
+          "texture": "#lever_grip"
+        },
+        "up": {
+          "texture": "#lever_grip"
+        },
+        "down": {
+          "texture": "#lever_grip"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SAS",
+    " E "
+  ],
+  "key": {
+    "S": {
+      "item": "create:iron_sheet"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "E": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "train_couplings:shibata_coupling",
+    "count": 2
+  }
+}

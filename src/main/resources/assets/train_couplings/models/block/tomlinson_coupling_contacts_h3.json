@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "sa3_cast": "train_couplings:block/sa3_cast",
+    "tomlinson_face": "train_couplings:block/tomlinson_face",
+    "contact_box": "train_couplings:block/contact_box",
+    "tomlinson_contacts": "train_couplings:block/tomlinson_contacts",
+    "particle": "train_couplings:block/contact_box"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        4,
+        3
+      ],
+      "to": [
+        12.5,
+        7.5,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tomlinson_contacts"
+        },
+        "south": {
+          "texture": "#contact_box"
+        },
+        "east": {
+          "texture": "#contact_box"
+        },
+        "west": {
+          "texture": "#contact_box"
+        },
+        "up": {
+          "texture": "#contact_box"
+        },
+        "down": {
+          "texture": "#contact_box"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        7.5,
+        5
+      ],
+      "to": [
+        10,
+        8.5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    }
+  ]
+}

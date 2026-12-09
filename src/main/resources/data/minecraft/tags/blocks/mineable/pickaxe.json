@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "train_couplings:scharfenberg_coupling",
+    "train_couplings:screw_coupling",
+    "train_couplings:round_buffer",
+    "train_couplings:square_buffer",
+    "train_couplings:sa3_coupling",
+    "train_couplings:dac_coupling",
+    "train_couplings:albert_coupling",
+    "train_couplings:short_coupling",
+    "train_couplings:shibata_coupling",
+    "train_couplings:tomlinson_coupling"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "CAC",
+    " I "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:iron_block"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "train_couplings:sa3_coupling",
+    "count": 4
+  }
+}

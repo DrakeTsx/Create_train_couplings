@@ -1,0 +1,79 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "coupling_black": "train_couplings:block/coupling_black",
+    "shibata_body": "train_couplings:block/shibata_body",
+    "shibata_face": "train_couplings:block/shibata_face",
+    "contact_box": "train_couplings:block/contact_box",
+    "contact_face": "train_couplings:block/contact_face",
+    "particle": "train_couplings:block/contact_box"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        4.5,
+        3.5
+      ],
+      "to": [
+        12.5,
+        7,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#contact_face"
+        },
+        "south": {
+          "texture": "#contact_box"
+        },
+        "east": {
+          "texture": "#contact_box"
+        },
+        "west": {
+          "texture": "#contact_box"
+        },
+        "up": {
+          "texture": "#contact_box"
+        },
+        "down": {
+          "texture": "#contact_box"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7,
+        5
+      ],
+      "to": [
+        9,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    }
+  ]
+}

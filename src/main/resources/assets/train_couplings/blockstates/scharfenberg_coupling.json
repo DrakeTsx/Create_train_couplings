@@ -1,0 +1,924 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "height": "0"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h0",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "0",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h0",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "0",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h0",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "0",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h0",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "1"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h1",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "1",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h1",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "1",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h1",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "1",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h1",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "2"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "2",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "2",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "2",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "3"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h3",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "3",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h3",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "3",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h3",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "3",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h3",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "4"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h4",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "4",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h4",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "4",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h4",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "height": "4",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h4",
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "0"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h0",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "0",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h0",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "0",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h0",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "0",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h0",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "1"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h1",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "1",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h1",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "1",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h1",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "1",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h1",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "2"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "2",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "2",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "2",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "3"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h3",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "3",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h3",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "3",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h3",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "3",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h3",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "4"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h4",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "4",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h4",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "4",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h4",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "height": "4",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h4",
+        "uvlock": false,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "0"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h0",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "0",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h0",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "0",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h0",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "0",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h0",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "1"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h1",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "1",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h1",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "1",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h1",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "1",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h1",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "2"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "2",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "2",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "2",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "3"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h3",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "3",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h3",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "3",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h3",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "3",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h3",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "4"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h4",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "4",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h4",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "4",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h4",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "height": "4",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h4",
+        "uvlock": false,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "0"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h0",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "0",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h0",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "0",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h0",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "0",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h0",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "1"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h1",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "1",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h1",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "1",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h1",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "1",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h1",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "2"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "2",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "2",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "2",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "3"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h3",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "3",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h3",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "3",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h3",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "3",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h3",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "4"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_body_h4",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "4",
+        "covered": "false"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_front_h4",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "4",
+        "covered": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_cap_h4",
+        "uvlock": false,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "height": "4",
+        "contacts": "true"
+      },
+      "apply": {
+        "model": "train_couplings:block/scharfenberg_coupling_contacts_h4",
+        "uvlock": false,
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "tram_red": "train_couplings:block/tram_red",
+    "hook_steel": "train_couplings:block/hook_steel",
+    "particle": "train_couplings:block/tram_red"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        1.5,
+        14
+      ],
+      "to": [
+        11,
+        6.5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        2.5,
+        6
+      ],
+      "to": [
+        9.5,
+        5.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        5,
+        1.5
+      ],
+      "to": [
+        11,
+        6,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tram_red"
+        },
+        "south": {
+          "texture": "#tram_red"
+        },
+        "east": {
+          "texture": "#tram_red"
+        },
+        "west": {
+          "texture": "#tram_red"
+        },
+        "up": {
+          "texture": "#tram_red"
+        },
+        "down": {
+          "texture": "#tram_red"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        2,
+        1.5
+      ],
+      "to": [
+        11,
+        3,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tram_red"
+        },
+        "south": {
+          "texture": "#tram_red"
+        },
+        "east": {
+          "texture": "#tram_red"
+        },
+        "west": {
+          "texture": "#tram_red"
+        },
+        "up": {
+          "texture": "#tram_red"
+        },
+        "down": {
+          "texture": "#tram_red"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        3,
+        5
+      ],
+      "to": [
+        11,
+        5,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tram_red"
+        },
+        "south": {
+          "texture": "#tram_red"
+        },
+        "east": {
+          "texture": "#tram_red"
+        },
+        "west": {
+          "texture": "#tram_red"
+        },
+        "up": {
+          "texture": "#tram_red"
+        },
+        "down": {
+          "texture": "#tram_red"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        6,
+        2.5
+      ],
+      "to": [
+        8.5,
+        7,
+        3.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hook_steel"
+        },
+        "south": {
+          "texture": "#hook_steel"
+        },
+        "east": {
+          "texture": "#hook_steel"
+        },
+        "west": {
+          "texture": "#hook_steel"
+        },
+        "up": {
+          "texture": "#hook_steel"
+        },
+        "down": {
+          "texture": "#hook_steel"
+        }
+      }
+    }
+  ]
+}

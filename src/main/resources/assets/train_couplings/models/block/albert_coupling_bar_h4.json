@@ -1,0 +1,76 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "tram_red": "train_couplings:block/tram_red",
+    "hook_steel": "train_couplings:block/hook_steel",
+    "particle": "train_couplings:block/hook_steel"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        15.25,
+        -8
+      ],
+      "to": [
+        9.5,
+        16.75,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hook_steel"
+        },
+        "south": {
+          "texture": "#hook_steel"
+        },
+        "east": {
+          "texture": "#hook_steel"
+        },
+        "west": {
+          "texture": "#hook_steel"
+        },
+        "up": {
+          "texture": "#hook_steel"
+        },
+        "down": {
+          "texture": "#hook_steel"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        13.5,
+        2.5
+      ],
+      "to": [
+        8.5,
+        17,
+        3.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#hook_steel"
+        },
+        "south": {
+          "texture": "#hook_steel"
+        },
+        "east": {
+          "texture": "#hook_steel"
+        },
+        "west": {
+          "texture": "#hook_steel"
+        },
+        "up": {
+          "texture": "#hook_steel"
+        },
+        "down": {
+          "texture": "#hook_steel"
+        }
+      }
+    }
+  ]
+}

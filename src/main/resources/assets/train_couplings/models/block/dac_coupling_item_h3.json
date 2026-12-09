@@ -1,0 +1,335 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "steel_dark": "train_couplings:block/steel_dark",
+    "coupling_black": "train_couplings:block/coupling_black",
+    "dac_body": "train_couplings:block/dac_body",
+    "dac_face": "train_couplings:block/dac_face",
+    "contact_box": "train_couplings:block/contact_box",
+    "contact_face": "train_couplings:block/contact_face",
+    "particle": "train_couplings:block/dac_body"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        6,
+        14
+      ],
+      "to": [
+        13,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        9,
+        8
+      ],
+      "to": [
+        10,
+        13,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        8,
+        10
+      ],
+      "to": [
+        11,
+        14,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#coupling_black"
+        },
+        "south": {
+          "texture": "#coupling_black"
+        },
+        "east": {
+          "texture": "#coupling_black"
+        },
+        "west": {
+          "texture": "#coupling_black"
+        },
+        "up": {
+          "texture": "#coupling_black"
+        },
+        "down": {
+          "texture": "#coupling_black"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        6.5,
+        3
+      ],
+      "to": [
+        13.5,
+        15.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dac_body"
+        },
+        "south": {
+          "texture": "#dac_body"
+        },
+        "east": {
+          "texture": "#dac_body"
+        },
+        "west": {
+          "texture": "#dac_body"
+        },
+        "up": {
+          "texture": "#dac_body"
+        },
+        "down": {
+          "texture": "#dac_body"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        6,
+        2
+      ],
+      "to": [
+        14,
+        16,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dac_face"
+        },
+        "south": {
+          "texture": "#dac_body"
+        },
+        "east": {
+          "texture": "#dac_body"
+        },
+        "west": {
+          "texture": "#dac_body"
+        },
+        "up": {
+          "texture": "#dac_body"
+        },
+        "down": {
+          "texture": "#dac_body"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        10,
+        0.5
+      ],
+      "to": [
+        13,
+        13.5,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dac_body"
+        },
+        "south": {
+          "texture": "#dac_body"
+        },
+        "east": {
+          "texture": "#dac_body"
+        },
+        "west": {
+          "texture": "#dac_body"
+        },
+        "up": {
+          "texture": "#dac_body"
+        },
+        "down": {
+          "texture": "#dac_body"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        10.5,
+        0
+      ],
+      "to": [
+        12.5,
+        13,
+        0.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dac_body"
+        },
+        "south": {
+          "texture": "#dac_body"
+        },
+        "east": {
+          "texture": "#dac_body"
+        },
+        "west": {
+          "texture": "#dac_body"
+        },
+        "up": {
+          "texture": "#dac_body"
+        },
+        "down": {
+          "texture": "#dac_body"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        8,
+        5
+      ],
+      "to": [
+        2.5,
+        10,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        16,
+        3
+      ],
+      "to": [
+        12,
+        19,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#contact_face"
+        },
+        "south": {
+          "texture": "#contact_box"
+        },
+        "east": {
+          "texture": "#contact_box"
+        },
+        "west": {
+          "texture": "#contact_box"
+        },
+        "up": {
+          "texture": "#contact_box"
+        },
+        "down": {
+          "texture": "#contact_box"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        15.5,
+        5
+      ],
+      "to": [
+        9,
+        16,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel_dark"
+        },
+        "south": {
+          "texture": "#steel_dark"
+        },
+        "east": {
+          "texture": "#steel_dark"
+        },
+        "west": {
+          "texture": "#steel_dark"
+        },
+        "up": {
+          "texture": "#steel_dark"
+        },
+        "down": {
+          "texture": "#steel_dark"
+        }
+      }
+    }
+  ]
+}

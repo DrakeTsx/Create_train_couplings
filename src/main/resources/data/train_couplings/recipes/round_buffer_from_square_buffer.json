@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "train_couplings:square_buffer"
+    }
+  ],
+  "result": {
+    "item": "train_couplings:round_buffer"
+  }
+}

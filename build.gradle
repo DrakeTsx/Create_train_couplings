@@ -1,0 +1,81 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0.24,6.2)'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = 'de.draketsx.traincouplings'
+base { archivesName = 'create_train_couplings' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+sourceSets {
+    debug {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'train_couplings.selftest', 'true'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            property 'train_couplings.scenario', project.findProperty('scenario') ?: ''
+            args '--quickPlaySingleplayer', 'selftest', '--username', 'Tester', '--width', '1600', '--height', '900'
+            mods { "${mod_id}" { source sourceSets.main; source sourceSets.debug } }
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'train_couplings.selftest', 'true'
+            property 'train_couplings.scenario', project.findProperty('scenario') ?: ''
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods { "${mod_id}" { source sourceSets.main; source sourceSets.debug } }
+        }
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.createmod.net' }     // Create, Ponder, Flywheel
+    maven { url = 'https://maven.tterrag.com/' }      // Registrate
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // Create 6 (MIT) nur zum Kompilieren; im Spiel bringt der Spieler Create selbst mit
+    compileOnly fg.deobf("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    compileOnly fg.deobf("net.createmod.ponder:Ponder-Forge-${minecraft_version}:${ponder_version}") { transitive = false }
+    compileOnly fg.deobf("dev.engine-room.flywheel:flywheel-forge-api-${minecraft_version}:${flywheel_version}") { transitive = false }
+
+    // Nur fuer Test-Starts in der Entwicklungsumgebung
+    runtimeOnly fg.deobf("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    runtimeOnly fg.deobf("net.createmod.ponder:Ponder-Forge-${minecraft_version}:${ponder_version}") { transitive = false }
+    runtimeOnly fg.deobf("dev.engine-room.flywheel:flywheel-forge-${minecraft_version}:${flywheel_version}") { transitive = false }
+    runtimeOnly fg.deobf("com.tterrag.registrate:Registrate:${registrate_version}")
+    runtimeOnly "io.github.llamalad7:mixinextras-forge:0.4.1"
+    debugCompileOnly fg.deobf("com.tterrag.registrate:Registrate:${registrate_version}")
+}
+
+processResources {
+    inputs.property 'version', mod_version
+    filesMatching('META-INF/mods.toml') { expand 'version': mod_version }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title': mod_id,
+            'Implementation-Title': project.name,
+            'Implementation-Version': mod_version
+        ])
+    }
+}
